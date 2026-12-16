@@ -1,6 +1,6 @@
 # Milad Shabani
 
-Software engineer in Vienna, Austria, and independent researcher on the reliability and evaluation of LLM coding agents. MSc in Artificial Intelligence.
+Software engineer in Vienna, Austria, and independent AI researcher. MSc in Artificial Intelligence.
 
 ### Research
 
